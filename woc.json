@@ -1,0 +1,10 @@
+{
+  "name": "RecordME",
+  "tagline": "A vocal recorder for rappers: lanes, stacked takes, effect chains, one-click mix.",
+  "platform": "Windows",
+  "stack": "Python 3.10, PySide6",
+  "licence": "GPL-3.0",
+  "beta": false,
+  "group": null,
+  "site": "https://github.com/Web-Of-Code"
+}
